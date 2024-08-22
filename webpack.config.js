@@ -48,10 +48,10 @@ Encore
     // })
 
     // enables and configure @babel/preset-env polyfills
-    .configureBabelPresetEnv((config) => {
-        config.useBuiltIns = 'usage';
-        config.corejs = '3.23';
-    })
+    // .configureBabelPresetEnv((config) => {
+    //     config.useBuiltIns = 'usage';
+    //     config.corejs = '3.23';
+    // })
 
     // enables Sass/SCSS support
     //.enableSassLoader()
@@ -68,6 +68,10 @@ Encore
 
     // uncomment if you're having problems with a jQuery plugin
     //.autoProvidejQuery()
+    
+    .when(Encore.isDev() || Encore.isDevServer(), (Encore) => {
+        Encore.enableEslintPlugin()
+    })
 ;
 
 module.exports = Encore.getWebpackConfig();
