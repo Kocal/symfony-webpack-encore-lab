@@ -68,10 +68,6 @@ Encore
 
     // uncomment if you're having problems with a jQuery plugin
     //.autoProvidejQuery()
-    
-    .when(Encore.isDev() || Encore.isDevServer(), (Encore) => {
-        Encore.enableEslintPlugin()
-    })
 ;
 
 module.exports = Encore.getWebpackConfig();

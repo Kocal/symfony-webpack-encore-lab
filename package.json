@@ -3,7 +3,7 @@
         "@babel/core": "^7.25.2",
         "@babel/eslint-parser": "^7.25.1",
         "@babel/preset-env": "^7.25.3",
-        "@symfony/webpack-encore": "^4.6.1",
+        "@symfony/webpack-encore": "file:../../workspace-os/sf-webpack-encore/symfony-webpack-encore-v5.0.1.tgz",
         "core-js": "^3.38.1",
         "eslint": "^8.57.0",
         "eslint-webpack-plugin": "^4.0.0",
@@ -20,5 +20,6 @@
         "dev": "encore dev",
         "watch": "encore dev --watch",
         "build": "encore production --progress"
-    }
+    },
+    "packageManager": "pnpm@8.15.9+sha512.499434c9d8fdd1a2794ebf4552b3b25c0a633abcee5bb15e7b5de90f32f47b513aca98cd5cfd001c31f0db454bc3804edccd578501e4ca293a6816166bbd9f81"
 }
