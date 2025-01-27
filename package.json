@@ -5,7 +5,7 @@
         "@babel/preset-env": "^7.25.3",
         "@hotwired/stimulus": "^3.0.0",
         "@symfony/stimulus-bridge": "^3.2.0",
-        "@symfony/webpack-encore": "file:../../workspace-os/sf-webpack-encore/symfony-webpack-encore-v5.0.1.tgz",
+        "@symfony/webpack-encore": "^5.0.1",
         "core-js": "^3.38.1",
         "eslint": "^8.57.0",
         "eslint-webpack-plugin": "^4.0.0",
@@ -23,5 +23,5 @@
         "watch": "encore dev --watch",
         "build": "encore production --progress"
     },
-    "packageManager": "pnpm@8.15.9+sha512.499434c9d8fdd1a2794ebf4552b3b25c0a633abcee5bb15e7b5de90f32f47b513aca98cd5cfd001c31f0db454bc3804edccd578501e4ca293a6816166bbd9f81"
+    "packageManager": "pnpm@9.15.4+sha512.b2dc20e2fc72b3e18848459b37359a32064663e5627a51e4c74b2c29dd8e8e0491483c3abb40789cfd578bf362fb6ba8261b05f0387d76792ed6e23ea3b1b6a0"
 }
