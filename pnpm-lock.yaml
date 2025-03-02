@@ -23,6 +23,9 @@ importers:
       '@symfony/stimulus-bridge':
         specifier: ^4.0.0
         version: 4.0.0(@hotwired/stimulus@3.2.2)
+      '@symfony/ux-leaflet-map':
+        specifier: ^2.23.0
+        version: 2.23.0(@hotwired/stimulus@3.2.2)(leaflet@1.9.4)
       '@symfony/webpack-encore':
         specifier: ^5.0.1
         version: 5.0.1(@babel/core@7.26.7)(@babel/preset-env@7.26.7(@babel/core@7.26.7))(@symfony/stimulus-bridge@4.0.0(@hotwired/stimulus@3.2.2))(postcss@8.5.1)(webpack-cli@5.1.4)(webpack-notifier@1.15.0)(webpack@5.97.1)
@@ -38,6 +41,9 @@ importers:
       globals:
         specifier: ^15.9.0
         version: 15.14.0
+      leaflet:
+        specifier: ^1.9.4
+        version: 1.9.4
       regenerator-runtime:
         specifier: ^0.13.11
         version: 0.13.11
@@ -650,6 +656,12 @@ packages:
     engines: {node: ^18.12.0 || ^20.0.0 || >=22.0}
     peerDependencies:
       '@hotwired/stimulus': ^3.0
+
+  '@symfony/ux-leaflet-map@2.23.0':
+    resolution: {integrity: sha512-TJMAKxaiDM9+jVM91DfAFpTb6TMz5tau3bl52o6E6AhMPD613elsLh/CRTw/w8jZOznJekR+GqY1aKbMfkVZHQ==}
+    peerDependencies:
+      '@hotwired/stimulus': ^3.0.0
+      leaflet: ^1.9.4
 
   '@symfony/webpack-encore@5.0.1':
     resolution: {integrity: sha512-2l9ssZCJDMKOXi1iggjn7HEaErdYvITvuheLvtXHAgR2mauV2FiE/pNFS+Bqz2sbj1g4pPcqJIl5AwFE9etOgg==}
@@ -1516,6 +1528,9 @@ packages:
   kind-of@6.0.3:
     resolution: {integrity: sha512-dcS1ul+9tmeD95T+x28/ehLgd9mENa3LsvDTtzm3vyBEO7RPptvAD+t44WVXaUjTBRcrpFeFlC8WCruUR456hw==}
     engines: {node: '>=0.10.0'}
+
+  leaflet@1.9.4:
+    resolution: {integrity: sha512-nxS1ynzJOmOlHp+iL3FyWqK89GtNL8U8rvlMOsQdTTssxZwCXh8N2NB3GDQOL+YR3XnWyZAxwQixURb+FA74PA==}
 
   levn@0.4.1:
     resolution: {integrity: sha512-+bT2uH4E5LGE7h/n3evcS/sQlJXCpIp6ym8OWJ5eV6+67Dsql/LaaT7qJBAt2rzfoa/5QBGBhxDix1dMt2kQKQ==}
@@ -3007,6 +3022,11 @@ snapshots:
       loader-utils: 2.0.4
       schema-utils: 4.3.0
 
+  '@symfony/ux-leaflet-map@2.23.0(@hotwired/stimulus@3.2.2)(leaflet@1.9.4)':
+    dependencies:
+      '@hotwired/stimulus': 3.2.2
+      leaflet: 1.9.4
+
   '@symfony/webpack-encore@5.0.1(@babel/core@7.26.7)(@babel/preset-env@7.26.7(@babel/core@7.26.7))(@symfony/stimulus-bridge@4.0.0(@hotwired/stimulus@3.2.2))(postcss@8.5.1)(webpack-cli@5.1.4)(webpack-notifier@1.15.0)(webpack@5.97.1)':
     dependencies:
       '@babel/core': 7.26.7
@@ -3843,6 +3863,8 @@ snapshots:
       json-buffer: 3.0.1
 
   kind-of@6.0.3: {}
+
+  leaflet@1.9.4: {}
 
   levn@0.4.1:
     dependencies:

@@ -5,11 +5,13 @@
         "@babel/preset-env": "^7.25.3",
         "@hotwired/stimulus": "^3.0.0",
         "@symfony/stimulus-bridge": "^4.0.0",
+        "@symfony/ux-leaflet-map": "file:vendor/symfony/ux-leaflet-map/assets",
         "@symfony/webpack-encore": "^5.0.1",
         "core-js": "^3.38.1",
         "eslint": "^8.57.0",
         "eslint-webpack-plugin": "^4.0.0",
         "globals": "^15.9.0",
+        "leaflet": "^1.9.4",
         "regenerator-runtime": "^0.13.11",
         "webpack": "^5.93.0",
         "webpack-cli": "^5.1.4",
@@ -24,4 +26,5 @@
         "build": "encore production --progress"
     },
     "packageManager": "pnpm@9.15.4+sha512.b2dc20e2fc72b3e18848459b37359a32064663e5627a51e4c74b2c29dd8e8e0491483c3abb40789cfd578bf362fb6ba8261b05f0387d76792ed6e23ea3b1b6a0"
+
 }
