@@ -1,4 +1,5 @@
 import Encore from "@symfony/webpack-encore";
+import MinimizerPlugin from 'minimizer-webpack-plugin/dist/index.js';
 
 // Manually configure the runtime environment if not already configured yet by the "encore" command.
 // It's useful when you use tools that rely on webpack.config.js file.
@@ -47,6 +48,11 @@ Encore
     .enableSourceMaps(!Encore.isProduction())
     // enables hashed filenames (e.g. app.abc123.css)
     .enableVersioning(Encore.isProduction())
+
+    .configureJsMinimizerPlugin((options) => {})
+    .configureCssMinimizerPlugin((options) => {
+        options.minify = MinimizerPlugin.lightningCssMinify;
+    })
 
     // configure Babel
     // .configureBabel((config) => {
